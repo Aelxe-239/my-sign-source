@@ -1,0 +1,24 @@
+{
+    "name": "我的全能签源",
+    "message": "欢迎使用我的软件源",
+    "identifier": "my-personal-source",
+    "sourceURL": "https://aelxe-239.github.io/my-sign-source/appstore.json",
+    "sourceicon": "",
+    "payURL": "",
+    "unlockURL": "",
+    "apps": [
+        {
+            "name": "示例App",
+            "version": "1.0.0",
+            "versionDate": "2026-08-19",
+            "versionDescription": "示例应用条目，复制本段并替换为你的真实应用信息即可。",
+            "lock": "0",
+            "downloadURL": "https://你的IPA直链地址/Example.ipa",
+            "isLanZouCloud": "0",
+            "iconURL": "https://你的图标直链地址/example_icon.png",
+            "bundleID": "com.example.app",
+            "tintColor": "",
+            "size": "0"
+        }
+    ]
+}
